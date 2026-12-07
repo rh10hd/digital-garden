@@ -39,7 +39,7 @@
 
 注释和正文混排我遇到的最普遍的情况就是使用了`<aside>`标签，部分阅读器（包括Kindle端的koreader）或者阅读软件会将其当作正文内容处理。虽然在阅读上无障碍，但是容易干扰阅读，尤其是当注释过长的时候，如下图：
 
-![正文和注释混排.png](/img/user/Collage/%E6%AD%A3%E6%96%87%E5%92%8C%E6%B3%A8%E9%87%8A%E6%B7%B7%E6%8E%92.png)
+![正文和注释混排.png](/img/user/Collage/assets/%E6%AD%A3%E6%96%87%E5%92%8C%E6%B3%A8%E9%87%8A%E6%B7%B7%E6%8E%92.png)
 
 如果是这样，最省事的方法就是直接改用能够识别`<aside>`标签的阅读器或者阅读软件，iOS端推荐使用自带的Books，非常强大的阅读工具，兼容性非常优秀，我几乎所有的电子书（epub格式）它都能正常处理，缺点就是支持的格式太少了，甚至连txt都不支持。
 
@@ -75,7 +75,7 @@ Android端推荐使用Moon Reader（静读天下），Android端上非常优秀�
 
 把鼠标放在注上，会有弹窗出现然后立刻消失，这一般是css有问题，在`sytlesheet.css`（可能会叫其他名字）找到对应的脚注格式更改即可。
 
-![脚注格式代码.png](/img/user/Collage/%E8%84%9A%E6%B3%A8%E6%A0%BC%E5%BC%8F%E4%BB%A3%E7%A0%81.png)
+![脚注格式代码.png](/img/user/Collage/assets/%E8%84%9A%E6%B3%A8%E6%A0%BC%E5%BC%8F%E4%BB%A3%E7%A0%81.png)
 
 我在`hover:`后增加了一个`after`所有注释即恢复正常。
 
@@ -95,7 +95,7 @@ Android端推荐使用Moon Reader（静读天下），Android端上非常优秀�
   <div class="mbp_pagebreak" id="calibre_pb_160"></div>
 ```
 
-![longshot20251030173854.png](/img/user/Collage/longshot20251030173854.png)
+![longshot20251030173854.png](/img/user/Collage/assets/longshot20251030173854.png)
 
 该书是范妮·弗拉格的《油炸绿番茄》。
 
