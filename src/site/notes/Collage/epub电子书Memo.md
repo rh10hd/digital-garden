@@ -73,11 +73,9 @@ Android端推荐使用Moon Reader（静读天下），Android端上非常优秀�
 
 #### 弹窗注释弹出后立刻消失
 
-把鼠标放在注上，会有弹窗出现然后立刻消失，这一般是css有问题，在`sytlesheet.css`（可能会叫其他名字）找到对应的脚注格式更改即可。
+把鼠标放在注上，会有弹窗出现然后立刻消失，这一般是css有问题，在`sytlesheet.css`（可能会叫其他名字）找到对应的脚注格式更改即可。我在`hover:`后增加了一个`after`所有注释立即恢复正常。
 
 ![脚注格式代码.png](/img/user/Collage/assets/%E8%84%9A%E6%B3%A8%E6%A0%BC%E5%BC%8F%E4%BB%A3%E7%A0%81.png)
-
-我在`hover:`后增加了一个`after`所有注释即恢复正常。
 
 #### 无注释
 
