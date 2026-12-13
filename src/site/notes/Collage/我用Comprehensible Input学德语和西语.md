@@ -2,6 +2,8 @@
 {"dg-publish":true,"permalink":"/Collage/我用Comprehensible Input学德语和西语/","created":"2026-09-14T16:42:04.110+08:00","dg-note-properties":{}}
 ---
 
+#语言
+
 ## 什么是Comprehensible Input？
 
 在[[Collage/关于我有ADHD这件事\|关于我有ADHD这件事]]这篇博文里我提到过我因为ADHD而使用新的学习方式来学习德语和西语，我一开始听取Gemini的意见决定使用Comprehensible Input（以下简称CI）的方法，这个方法来自语言学家Stephen Krashen提出的输入假说（Input Theory），网上对于CI的定义有很多，总的来说就是使用简单的句子和单词，通过对环境、周围事物的描述来让二语学习者来记忆词汇和句子。

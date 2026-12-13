@@ -2,6 +2,8 @@
 {"dg-publish":true,"permalink":"/Collage/我为什么放弃了Apple Watch？/","created":"2026-12-01T21:27:20.935+08:00","dg-note-properties":{}}
 ---
 
+#Tech #minimalism 
+
 ## 我与Apple Watch的“爱恨情仇”
 
 我用Apple Watch大概有6年，将近7年的时间。

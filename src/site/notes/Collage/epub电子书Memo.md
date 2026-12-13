@@ -2,6 +2,8 @@
 {"dg-publish":true,"permalink":"/Collage/epub电子书Memo/","created":"2025-10-30T08:33:03.000+08:00","dg-note-properties":{}}
 ---
 
+#阅读
+
 ## 概览
 
 之前在[[Collage/Kindle的一点随想\|Kindle的一点随想]]里提过最近都在使用kindle看书，那么找书就成了一项重要工作，我原以为找完书用Calibre导出再放进kindle就好了，可是没想到有些书在kindle里“水土不服”，不是大小不适配kindle就是注释无法在kindle正常显示，于是我又走上了“制作”电子书的道路，现在特意记录一下。
